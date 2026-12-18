@@ -1,0 +1,12 @@
+[package]
+name = "nagad-bridge"
+version = "0.1.0"
+edition = "2021"
+description = "Server-side client for the nagad checkout bridge"
+license = "MIT"
+repository = "https://github.com/iamtashanto/nagad-rust"
+
+[dependencies]
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "json", "rustls-tls"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
